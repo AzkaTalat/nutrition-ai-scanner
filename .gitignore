@@ -1,0 +1,5 @@
+config.json
+users.json
+nutrition_data.json
+__pycache__/
+*.pyc
